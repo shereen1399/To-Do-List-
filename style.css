@@ -1,0 +1,59 @@
+.fath{
+
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    align-items: center;
+    justify-content: center;
+    margin: 50px auto;
+    width: 500px;
+    height: 500px;
+   background: url("./photo-1650735310415-392ab5378954.avif" ) center /cover  no-repeat;
+
+}
+
+.add{
+
+    display: flex;
+   
+    gap: 5px;
+    border-radius: 5px;
+
+
+}
+.add input{
+   width:  300px;
+    height: 30px;
+     border-radius: 5px;
+}
+.add button{
+     background: green;
+     color: white;
+     cursor: pointer;
+     border: none;
+     border-radius: 5px;
+     width: 50px;
+}
+
+
+
+@media (max-width: 515px){
+    .fath{
+   background: url("./photo-1650735310415-392ab5378954.avif" ) center /cover  no-repeat;
+    margin: 50px auto;
+        width: 300px;
+    height: 300px;
+
+    }
+    .add input{
+   width:  200px;
+    height: 30px;
+     border-radius: 5px;
+}
+
+
+    .add{
+        flex-direction: flex;
+    }
+ 
+}
